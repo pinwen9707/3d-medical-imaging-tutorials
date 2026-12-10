@@ -6,15 +6,15 @@ Hands-on tutorials for 3D medical image classification, featuring implementation
 
 | Framework | Language | View Notebook | Open in Colab |
 | --- | --- | --- | --- |
-| TensorFlow | 繁體中文 | [View Notebook](https://github.com/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial.ipynb) |
-| TensorFlow | English | [View Notebook](https://github.com/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial_EN.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial_EN.ipynb) |
-| PyTorch | 繁體中文 | [View Notebook](https://github.com/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial.ipynb) |
-| PyTorch | English | [View Notebook](https://github.com/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial_EN.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial_EN.ipynb) |
+| TensorFlow | 繁體中文 | [View Notebook](Tensorflow_tutorial.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial.ipynb) |
+| TensorFlow | English | [View Notebook](Tensorflow_tutorial_EN.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/Tensorflow_tutorial_EN.ipynb) |
+| PyTorch | 繁體中文 | [View Notebook](PyTorch_Tutorial.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial.ipynb) |
+| PyTorch | English | [View Notebook](PyTorch_Tutorial_EN.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinwen9707/3d-medical-imaging-tutorials/blob/main/PyTorch_Tutorial_EN.ipynb) |
 
 ## What You Will Learn
 
 - 3D image preprocessing and augmentation
-- Building a 3D CNN
+- Building a 3D convolutional neural network (CNN)
 - Binary focal loss
 - Model training and early stopping
 - 5-fold cross-validation
@@ -22,16 +22,16 @@ Hands-on tutorials for 3D medical image classification, featuring implementation
 
 ## Getting Started
 
-1. Click **Open in Colab** for either tutorial.
+1. Click **Open in Colab** for your preferred tutorial.
 2. Select **Runtime → Change runtime type → GPU**.
 3. Select **Runtime → Run all**.
 
-Both notebooks generate synthetic data, so no dataset download is required. Tutorial explanations are available in Traditional Chinese and English. English editions preserve the original outputs unchanged.
+All tutorials use synthetic data, so no external dataset is required. Tutorial explanations are available in Traditional Chinese and English.
 
 ## Notes
 
-Full training with the default settings has not been verified. These tutorials are for educational purposes only.
+Full training with the default settings has not been verified. These tutorials are intended for educational purposes. Results obtained using synthetic data do not represent clinical performance.
 
 ## License
 
-Original code and tutorial content are licensed under the MIT License. Third-party illustrations are excluded; see [SOURCES.md](SOURCES.md) for their permission status.
+This project is licensed under the [MIT License](LICENSE).
